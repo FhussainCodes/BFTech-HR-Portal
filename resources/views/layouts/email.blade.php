@@ -10,7 +10,6 @@
           crossorigin="anonymous">
 </head>
 <body>
-
     <h2>BFTech HR Portal</h2>
     <hr>
 
