@@ -70,7 +70,6 @@
                 <i class="bi bi-bell fs-5"></i>
             </a>
 
-            <!-- Settings / Profile Dropdown -->
             <div class="dropdown">
                 <a href="#" class="text-dark p-1 d-inline-block" data-bs-toggle="dropdown">
                     <i class="bi bi-gear fs-5"></i>
