@@ -6,7 +6,7 @@
     <title>HR Portal</title>
     <link rel="icon" type="image/png" href="{{ asset('bftech-favicon.png') }}">
 
-    <!-- Bootstrap 5 CSS & Icons -->
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
