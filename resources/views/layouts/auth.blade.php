@@ -23,7 +23,7 @@
 
 <body class="{{ app()->getLocale() == 'ur' ? 'rtl-mode' : '' }} d-flex flex-column min-vh-100">
 
-    <!-- Guest Top Header (Only Language Switcher) -->
+
     <header class="p-3 border-bottom bg-white d-flex justify-content-between align-items-center">
         <!-- Logo / App Name -->
         <div class="fw-bold fs-5 text-primary">
