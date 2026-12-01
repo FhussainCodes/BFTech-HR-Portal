@@ -30,7 +30,6 @@
             BFTech HR Portal
         </div>
 
-        <!-- Language Switcher Dropdown -->
         <div class="dropdown">
             <button class="btn btn-sm btn-outline-secondary dropdown-toggle d-flex align-items-center gap-1" 
                     type="button" id="langDropdown" data-bs-toggle="dropdown" aria-expanded="false">
