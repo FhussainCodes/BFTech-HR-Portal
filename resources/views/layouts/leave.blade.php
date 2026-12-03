@@ -14,7 +14,6 @@
                    class="btn leave-btn {{ request()->routeIs('leave.index.show') ? 'btn-primary' : 'btn-outline-primary' }}">
                     {{ __('leave.show_leaves') }}
                 </a>
-
                 <a href="{{ route('leave.apply.create') }}"
                    class="btn leave-btn {{ request()->routeIs('leave.apply.create') ? 'btn-primary' : 'btn-outline-primary' }}">
                     {{ __('leave.apply_leave') }}
